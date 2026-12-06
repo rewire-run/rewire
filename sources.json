@@ -1,17 +1,17 @@
 {
-  "version": "0.17.0",
+  "version": "0.18.0",
   "platforms": {
     "aarch64-linux": {
       "platform": "aarch64-unknown-linux-gnu",
-      "sha256": "6542d9c9f95ca5bef3569eaa835230a832a6e322c4a2f85288459784f33d3901"
+      "sha256": "a9da5f60f09115a18fa7a13b2b23cee6d09ea9c559891e68e8950a37c7a3cce1"
     },
     "x86_64-linux": {
       "platform": "x86_64-unknown-linux-gnu",
-      "sha256": "342be088aaffb89751450b4ccf4dc8c3bbc1a648a2bbfe705b884374209af25b"
+      "sha256": "1968ce59108c6064170abea3ce2a125129d6e5127df538876fa3b6780afb3497"
     },
     "aarch64-darwin": {
       "platform": "aarch64-apple-darwin",
-      "sha256": "5700bfee0d3bcf280ef5fab6834b10220038eaa9dbe7fc044f550337527528a5"
+      "sha256": "657357d9a4129b66f484e1a1e714a61cb5e960b39d25665322c99b075a97ebf5"
     }
   }
 }
